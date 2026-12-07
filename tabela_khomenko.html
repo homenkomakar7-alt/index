@@ -1,56 +1,71 @@
 <!DOCTYPE html>
-<html lang="pl-PL">
+<html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <title>Tabela HTML - Khomenko 2G6</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dane procesorowe – Makar 2G/g1</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px 16px; background: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .sheet {
+    max-width: 1050px; margin: 0 auto; padding: 12px;
+    background: #fff;
+  }
+  table {
+    width: 100%; border-collapse: collapse; table-layout: fixed;
+    border: 2px solid #6336a8;
+  }
+  th, td {
+    border: 2px solid #6336a8;
+    text-align: center; vertical-align: middle;
+    padding: 12px 6px; overflow-wrap: anywhere;
+  }
+  th {
+    background: #80c9e8; color: #b6d84b;
+    font-weight: bold; font-size: clamp(11px, 1.6vw, 17px);
+    height: 94px;
+  }
+  td {
+    font-size: clamp(11px, 1.55vw, 17px);
+    font-weight: bold; height: 78px;
+  }
+  tr.dark td { background: #14551d; color: #c85c35; }
+  tr.mid td { background: #85d66d; color: #f1b3a5; }
+  tr.light td { background: #b9e8a9; color: #f4d0c6; height: 106px; }
+  tr.pale td { background: #d8f0ce; color: #f6ddd5; height: 82px; }
+  th:nth-child(1) { width: 18%; }
+  th:nth-child(2) { width: 10%; }
+  th:nth-child(3) { width: 12%; }
+  th:nth-child(4) { width: 8%; }
+  th:nth-child(5) { width: 12%; }
+  th:nth-child(6) { width: 13%; }
+  th:nth-child(7) { width: 12%; }
+  th:nth-child(8) { width: 15%; }
+  .source {
+    display: table; margin: 22px auto 0; padding: 4px 8px;
+    background: #00e51c; color: #111; font-size: 13px;
+    font-weight: bold; text-align: center;
+  }
+  @media (max-width: 650px) {
+    body { padding: 8px 4px; }
+    .sheet { padding: 3px; }
+    th, td { padding: 7px 3px; }
+    th { height: 78px; }
+  }
+</style>
 </head>
 <body>
-    <table style="border: 4px solid #1A237E; border-collapse: collapse; width: 85%;" align="center">
-        <caption style="font-weight: bold; font-size: 18px; padding: 10px;">Dane komputerowe Khomenko Makar 2G6</caption>
-        <thead>
-            <tr style="background-color: #FFF59D;">
-                <th style="border: 1px solid #1A237E; padding: 8px;">Model</th>
-                <th style="border: 1px solid #1A237E; padding: 8px;">Taktowanie</th>
-                <th style="border: 1px solid #1A237E; padding: 8px;">VRAM</th>
-                <th style="border: 1px solid #1A237E; padding: 8px;">Szyna</th>
-                <th style="border: 1px solid #1A237E; padding: 8px;">Chłodzenie</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr style="background-color: #C8E6C9;">
-                <td style="border: 1px solid #1A237E; padding: 6px;">RTX 4090</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: right;">2520 MHz</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">24 GB</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">384-bit</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">Potrójne</td>
-            </tr>
-            <tr style="background-color: #B3E5FC;">
-                <td style="border: 1px solid #1A237E; padding: 6px;">RTX 4080</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: right;">2295 MHz</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">16 GB</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">256-bit</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">Podwójne</td>
-            </tr>
-            <tr style="background-color: #D1C4E9;">
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;" colspan="3">Wsparcie Ray Tracingu</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">192-bit</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">Pasywne</td>
-            </tr>
-            <tr style="background-color: #E1BEE7;">
-                <td style="border: 1px solid #1A237E; padding: 6px;" rowspan="2">Zintegrowane</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: right;">1800 MHz</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">Systemowa</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">64-bit</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">Radiator</td>
-            </tr>
-            <tr style="background-color: #E1BEE7;">
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: right;">2200 MHz</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">Dynamiczna</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">128-bit</td>
-                <td style="border: 1px solid #1A237E; padding: 6px; text-align: center;">Blok wodny</td>
-            </tr>
-        </tbody>
+  <main class="sheet">
+    <table aria-label="Dane procesorowe">
+      <caption style="caption-side:top; background:#c5e8f4; color:#7a3d3d; font-weight:bold; padding:7px; border:2px solid #6336a8; border-bottom:0;">
+        Dane proceserowe – Makar 2G/g1
+      </caption>
+      <thead><tr><th>Procesor</th><th>Firma</th><th>Rdzenie / Wątki</th><th>GHz</th><th>Pamięć cache (MB)</th><th>Pobór Mocy (W)</th><th>Maks. pobór mocy (W)</th><th>ROK PREMIERY</th></tr></thead>
+      <tbody><tr class="dark"><td>AMD Ryzen 9 9950X3D</td><td>AMD</td><td>16 / 32</td><td>Up to 5.7</td><td>144</td><td>120W</td><td>~170</td><td>2025</td></tr><tr class="dark"><td>Intel Core Ultra 9 285K</td><td>Intel</td><td>24 / 24</td><td>Up to 5.7</td><td>36</td><td>125W (PBP)</td><td>250</td><td>2024</td></tr><tr class="mid"><td>AMD Threadripper 7980X</td><td>AMD</td><td>64 / 128</td><td>Up to 5.4</td><td>320</td><td>350W</td><td>~500</td><td>2023</td></tr><tr class="light"><td>Intel Core i7-14700K</td><td>Intel</td><td>20 / 28</td><td>Up to 5.6</td><td>33</td><td>125W (PBP)</td><td>253</td><td>2023</td></tr><tr class="pale"><td>Intel Core i5-14600KF</td><td>Intel</td><td>14 / 20</td><td>Up to 5.3</td><td>24</td><td>125W (PBP)</td><td>181</td><td>2023</td></tr></tbody>
     </table>
-    <p style="color: red;"><u><i>Źródło: własne</i></u></p>
+  </main>
 </body>
 </html>
